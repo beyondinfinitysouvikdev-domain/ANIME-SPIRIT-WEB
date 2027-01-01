@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>Anime Spirit | Discover. Explore. Connect.</title>
+  <meta name="description" content="Anime Spirit is an anime media brand with curated picks, articles and a community.">
+  <meta property="og:title" content="Anime Spirit">
+  <meta property="og:description" content="Discover. Explore. Connect.">
+  <!-- Replace this placeholder with your published website URL and image path. -->
+  <meta property="og:image" content="https://YOUR-SITE/Anime%20Spirit%20logo.jpg">
+  <link rel="icon" href="Anime Spirit logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style (1).css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="#home">
+        <img src="Anime Spirit logo.jpg" alt="" width="42" height="42" onerror="this.hidden=true">
+        <span>ANIME <b>SPIRIT</b><small>DISCOVER YOUR NEXT WORLD</small></span>
+      </a>
+
+      <form class="top-search" role="search" action="#anime" onsubmit="return false">
+        <span aria-hidden="true">⌕</span>
+        <label class="sr-only" for="top-search-input">Search anime</label>
+        <input id="top-search-input" type="search" placeholder="Search anime..." autocomplete="off">
+        <kbd>/</kbd>
+      </form>
+
+    </nav>
+  </header>
+
+  <aside class="side-rail" aria-label="Quick navigation">
+    <a href="#home" aria-label="Home" title="Home"><span>⌂</span></a>
+    <a href="#home" data-focus-search aria-label="Search anime" title="Search anime"><span>⌕</span></a>
+    <a href="#anime" aria-label="Anime" title="Anime"><span>▧</span></a>
+    <a href="#articles" aria-label="Articles" title="Articles"><span>▤</span></a>
+    <a href="#community" aria-label="Community" title="Community"><span>♧</span></a>
+    <a href="#about" aria-label="About" title="About"><span>ⓘ</span></a>
+  </aside>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <img class="hero-bg" src="Crimson Anime Spirit Cosmic Banner.png" alt="" fetchpriority="high" onerror="this.hidden=true">
+      <div class="hero-shade"></div>
+      <div class="hero-topline">
+        <span class="eyebrow"><i></i> YOUR ANIME UNIVERSE</span>
+        <span class="hero-index">01 <b>/</b> DISCOVER</span>
+      </div>
+      <div class="hero-content">
+        <div class="hero-kicker"><span>✦</span> DISCOVER · EXPLORE · CONNECT</div>
+        <h1>Find your next<br><em>anime obsession.</em></h1>
+        <p>Discover new worlds, meet unforgettable characters, and explore the endless universe of anime. Your anime journey starts here!</p>
+        <div class="hero-actions">
+          <a class="btn" href="#anime"><span class="play-icon">▶</span> EXPLORE ANIME <span class="arrow">↗</span></a>
+          <a class="text-link" href="#about">GET TO KNOW US <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span><b>01</b> / 04 &nbsp; THE JOURNEY STARTS HERE</span>
+        <a href="#anime">SCROLL TO EXPLORE <span>↓</span></a>
+      </div>
+      <div class="hero-glow"></div>
+    </section>
+
+    <section id="anime" class="wrap section reveal">
+      <div class="section-heading">
+        <div><span class="section-kicker">CURATED FOR YOUR NEXT BINGE</span><h2>Anime</em></h2></div>
+        <span class="section-count">01 <i>—</i> PICKS</span>
+      </div>
+      <div class="tools">
+        <div id="filters" class="actions" aria-label="Filter by genre"></div>
+      </div>
+      <div id="anime-grid" class="grid" aria-live="polite"></div>
+      <p id="empty" class="empty" role="status" hidden>No anime found. Try another name or choose All.</p>
+    </section>
+
+    <section id="articles" class="wrap section reveal">
+      <div class="section-heading">
+        <div><span class="section-kicker">NOTES FROM THE ANIME WORLD</span><h2>ANIME CHARACTERS</h2></div>
+        <span class="section-count">02 <i>—</i> READ</span>
+      </div>
+      <div id="article-list" class="grid"></div>
+    </section>
+
+    <section id="community" class="section band reveal">
+      <div class="wrap community-inner">
+        <div><span class="section-kicker">YOUR PEOPLE. YOUR FANDOM.</span><h2>Anime is better<br><em>together.</em></h2></div>
+        <div class="community-copy">
+          <p>Talk about new episodes, swap recommendations and share fan art.</p>
+          <div class="actions">
+            <a class="btn" data-social="discord" hidden>JOIN OUR DISCORD <span>↗</span></a>
+            <a class="btn ghost" data-social="instagram">FOLLOW ON INSTAGRAM <span>↗</span></a>
+          </div>
+          <p class="setup-note" id="community-note" hidden>Community links will appear here when they are added.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="wrap section reveal">
+      <div class="section-heading">
+        <div><span class="section-kicker">A LITTLE ABOUT THE PEOPLE BEHIND IT</span><h2>About <em>Anime Spirit</em></h2></div>
+        <span class="section-count">03 <i>—</i> ABOUT</span>
+      </div>
+      <p class="about-copy">Our mission is to help fans, especially in India, find their next favourite story and people to talk about it with.</p>
+      <div id="team" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-top">
+      <a class="footer-brand" href="#home">ANIME <b>SPIRIT.</b></a>
+      <div class="actions">
+        <a data-social="instagram">Instagram ↗</a>
+        <a data-social="discord" hidden>Discord ↗</a>
+        <a data-social="email" hidden>Email us ↗</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <small>© <span id="year"></span> Anime Spirit. Anime titles belong to their respective owners.</small>
+      <a href="#home">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <button id="to-top" type="button" aria-label="Scroll to top" hidden>↑</button>
+
+  <dialog id="reader" aria-labelledby="reader-title">
+    <div class="reader-heading"><h3 id="reader-title"></h3><button class="reader-close" type="button" aria-label="Close">×</button></div>
+    <p id="reader-body"></p>
+    <form method="dialog"><button class="btn" value="close">Close</button></form>
+  </dialog>
+
+<script src="script (1).js"></script>
+<script src="snow.js"></script>
+<script src="Entrasnow.js"></script>
+</body>
+</html></body>
+</html>
